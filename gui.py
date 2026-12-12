@@ -1,4 +1,4 @@
-# Form implementation generated from reading ui file 'updated.ui'
+# Form implementation generated from reading ui file 'thirdtry.ui'
 #
 # Created by: PyQt6 UI code generator 6.12.1
 #
@@ -1235,16 +1235,20 @@ class Ui_MainWindow(object):
         self.player_label_2.setGeometry(QtCore.QRect(470, 40, 101, 16))
         self.player_label_2.setAlignment(QtCore.Qt.AlignmentFlag.AlignCenter)
         self.player_label_2.setObjectName("player_label_2")
-        self.feedback = QtWidgets.QLabel(parent=self.centralwidget)
-        self.feedback.setGeometry(QtCore.QRect(110, 310, 511, 20))
-        self.feedback.setAlignment(QtCore.Qt.AlignmentFlag.AlignCenter)
-        self.feedback.setObjectName("feedback")
+        self.player_feedback = QtWidgets.QLabel(parent=self.centralwidget)
+        self.player_feedback.setGeometry(QtCore.QRect(110, 310, 201, 20))
+        self.player_feedback.setAlignment(QtCore.Qt.AlignmentFlag.AlignCenter)
+        self.player_feedback.setObjectName("player_feedback")
         self.new_game = QtWidgets.QPushButton(parent=self.centralwidget)
         self.new_game.setGeometry(QtCore.QRect(300, 20, 130, 32))
         self.new_game.setObjectName("new_game")
         self.submit = QtWidgets.QPushButton(parent=self.centralwidget)
         self.submit.setGeometry(QtCore.QRect(300, 270, 130, 32))
         self.submit.setObjectName("submit")
+        self.bot_feedback = QtWidgets.QLabel(parent=self.centralwidget)
+        self.bot_feedback.setGeometry(QtCore.QRect(420, 310, 201, 20))
+        self.bot_feedback.setAlignment(QtCore.Qt.AlignmentFlag.AlignCenter)
+        self.bot_feedback.setObjectName("bot_feedback")
         MainWindow.setCentralWidget(self.centralwidget)
         self.statusbar = QtWidgets.QStatusBar(parent=MainWindow)
         self.statusbar.setObjectName("statusbar")
@@ -1258,9 +1262,10 @@ class Ui_MainWindow(object):
         MainWindow.setWindowTitle(_translate("MainWindow", "MainWindow"))
         self.player_label.setText(_translate("MainWindow", "Player Guesses"))
         self.player_label_2.setText(_translate("MainWindow", "Player Ships"))
-        self.feedback.setText(_translate("MainWindow", "Welcome! Press \"Start / Reset\" to begin playing battleship!"))
+        self.player_feedback.setText(_translate("MainWindow", "Welcome!"))
         self.new_game.setText(_translate("MainWindow", "Start / Reset"))
         self.submit.setText(_translate("MainWindow", "Submit Guess"))
+        self.bot_feedback.setText(_translate("MainWindow", "Press start to play!"))
 
 
 if __name__ == "__main__":
