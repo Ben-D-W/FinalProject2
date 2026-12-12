@@ -1,4 +1,4 @@
-# Form implementation generated from reading ui file 'thirdtry.ui'
+# Form implementation generated from reading ui file 'usernameui.ui'
 #
 # Created by: PyQt6 UI code generator 6.12.1
 #
@@ -12,14 +12,14 @@ from PyQt6 import QtCore, QtGui, QtWidgets
 class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
         MainWindow.setObjectName("MainWindow")
-        MainWindow.resize(731, 600)
+        MainWindow.resize(731, 375)
         sizePolicy = QtWidgets.QSizePolicy(QtWidgets.QSizePolicy.Policy.Fixed, QtWidgets.QSizePolicy.Policy.Fixed)
         sizePolicy.setHorizontalStretch(1)
         sizePolicy.setVerticalStretch(0)
         sizePolicy.setHeightForWidth(MainWindow.sizePolicy().hasHeightForWidth())
         MainWindow.setSizePolicy(sizePolicy)
-        MainWindow.setMinimumSize(QtCore.QSize(731, 600))
-        MainWindow.setMaximumSize(QtCore.QSize(731, 600))
+        MainWindow.setMinimumSize(QtCore.QSize(731, 375))
+        MainWindow.setMaximumSize(QtCore.QSize(731, 375))
         self.centralwidget = QtWidgets.QWidget(parent=MainWindow)
         self.centralwidget.setObjectName("centralwidget")
         self.player_A1 = QtWidgets.QRadioButton(parent=self.centralwidget)
@@ -1249,6 +1249,19 @@ class Ui_MainWindow(object):
         self.bot_feedback.setGeometry(QtCore.QRect(420, 310, 201, 20))
         self.bot_feedback.setAlignment(QtCore.Qt.AlignmentFlag.AlignCenter)
         self.bot_feedback.setObjectName("bot_feedback")
+        self.name_label = QtWidgets.QLabel(parent=self.centralwidget)
+        self.name_label.setGeometry(QtCore.QRect(20, 230, 71, 16))
+        self.name_label.setAlignment(QtCore.Qt.AlignmentFlag.AlignCenter)
+        self.name_label.setObjectName("name_label")
+        self.name_label_2 = QtWidgets.QLabel(parent=self.centralwidget)
+        self.name_label_2.setGeometry(QtCore.QRect(20, 245, 71, 20))
+        self.name_label_2.setAlignment(QtCore.Qt.AlignmentFlag.AlignCenter)
+        self.name_label_2.setObjectName("name_label_2")
+        self.username_input = QtWidgets.QLineEdit(parent=self.centralwidget)
+        self.username_input.setGeometry(QtCore.QRect(20, 270, 121, 21))
+        self.username_input.setMaxLength(10)
+        self.username_input.setPlaceholderText("")
+        self.username_input.setObjectName("username_input")
         MainWindow.setCentralWidget(self.centralwidget)
         self.statusbar = QtWidgets.QStatusBar(parent=MainWindow)
         self.statusbar.setObjectName("statusbar")
@@ -1266,6 +1279,8 @@ class Ui_MainWindow(object):
         self.new_game.setText(_translate("MainWindow", "Start / Reset"))
         self.submit.setText(_translate("MainWindow", "Submit Guess"))
         self.bot_feedback.setText(_translate("MainWindow", "Press start to play!"))
+        self.name_label.setText(_translate("MainWindow", "Insert"))
+        self.name_label_2.setText(_translate("MainWindow", "Username:"))
 
 
 if __name__ == "__main__":
